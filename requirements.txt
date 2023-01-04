@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+statsmodels
+matplotlib
+plotly
+tensorflow # For LSTM/GRU models
+# Simulated change on 2023-01-04 12:31:00
