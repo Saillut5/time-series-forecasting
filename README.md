@@ -1,0 +1,85 @@
+# Time Series Forecasting
+
+Implementations and comparisons of various time series forecasting models, from classical statistical approaches to modern deep learning techniques. This repository serves as a comprehensive resource for understanding and applying time series analysis.
+
+## Features
+
+*   **Classical Models:** ARIMA, SARIMA, Exponential Smoothing.
+*   **Machine Learning Models:** Random Forest, Gradient Boosting, SVM for time series.
+*   **Deep Learning Models:** LSTMs, GRUs, Temporal Convolutional Networks (TCNs).
+*   **Feature Engineering:** Utilities for creating lagged features, rolling statistics, and Fourier transforms.
+*   **Evaluation Metrics:** MAE, MSE, RMSE, MAPE for forecast accuracy.
+*   **Visualization:** Tools for plotting time series data, forecasts, and residuals.
+
+## Getting Started
+
+### Installation
+
+```bash
+git clone https://github.com/Saillut5/time-series-forecasting.git
+cd time-series-forecasting
+pip install -r requirements.txt
+```
+
+### Usage
+
+```python
+from ts_forecasting.data import load_data
+from ts_forecasting.models import ARIMAModel
+from ts_forecasting.evaluate import evaluate_model
+
+# Load time series data
+data = load_data("data/monthly_sales.csv")
+
+# Initialize and train ARIMA model
+model = ARIMAModel(order=(5,1,0))
+model.train(data["value"])
+
+# Make predictions
+forecast = model.predict(steps=12)
+
+# Evaluate model
+# evaluate_model(data["value"], forecast)
+```
+
+## Project Structure
+
+```
+time-series-forecasting/
+├── ts_forecasting/
+│   ├── __init__.py
+│   ├── data/
+│   │   ├── __init__.py
+│   │   └── loader.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── arima.py
+│   │   └── lstm.py
+│   ├── evaluate/
+│   │   ├── __init__.py
+│   │   └── metrics.py
+│   └── utils/
+│       ├── __init__.py
+│       └── plots.py
+├── notebooks/
+│   ├── EDA.ipynb
+│   └── Model_Comparison.ipynb
+├── requirements.txt
+├── README.md
+└── LICENSE
+```
+
+## Contributing
+
+We welcome contributions! Please see our `CONTRIBUTING.md` for more details.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Badges
+
+[![Python Version](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub Stars](https://img.shields.io/github/stars/Saillut5/time-series-forecasting.svg?style=social&label=Stars)](https://github.com/Saillut5/time-series-forecasting)
+# Simulated change on 2023-01-09 16:14:00
